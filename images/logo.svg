@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" role="img" aria-label="Logo du Camping La Rive aux Hérons">
+  <circle cx="50" cy="50" r="48" fill="#1f5c4d"/>
+  <circle cx="68" cy="32" r="13" fill="#e2703a"/>
+  <!-- héron stylisé -->
+  <path d="M40 78 L40 58 C40 48 46 44 48 36 C49 31 47 27 43 26 L30 27 L43 22 C50 20 55 25 54 33 C53 42 48 47 48 56 L48 78" fill="none" stroke="#fbf6ec" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M44 50 C52 52 58 60 57 70 C52 68 46 64 44 58 Z" fill="#fbf6ec"/>
+  <!-- rivière -->
+  <path d="M14 80 C22 75 28 85 36 80 S50 75 58 80 S72 85 86 79" fill="none" stroke="#9fd0c0" stroke-width="4" stroke-linecap="round"/>
+  <path d="M24 90 C31 86 37 93 44 89 S57 86 64 90 S72 92 77 89" fill="none" stroke="#9fd0c0" stroke-width="3.5" stroke-linecap="round"/>
+</svg>
